@@ -183,15 +183,15 @@ window.WEEKLY_MENU = {
       { name: 'Crema di Zucca', description: 'Samtige Kürbiscremesuppe, garniert mit gerösteten Kürbiskernen', price: '€ 8,50' }
     ] },
     { category: 'Primi piatti', items: [
-      { name: 'Cannelloni alla Zucca', description: 'Zarte Teigröllchen mit feiner Kürbis-Ricotta-Füllung an cremiger Gorgonzolasauce, vollendet mit mediterranen Akzenten und knusprigem Crumble', price: '€ 16,50' },
       { name: 'Pasta con Tonno e Melanzane', description: 'Pasta mit zartem Thunfisch, gebratenen Auberginen und frischer Minze in einer leichten Cherrytomaten-Weißwein-Sauce', price: '€ 17,50' },
-      { name: 'Risotto ai Porcini', description: 'Cremiger Arborio-Reis, verfeinert mit aromatischen Steinpilzen, frischer Butter und feinstem Parmesan', price: '€ 19,50' },
-      { name: 'Tagliolini al Tartufo', description: 'Hauchdünne Bandnudeln in edler Butter-Trüffel-Parmesan-Sauce, krönend vollendet mit frisch gehobeltem Trüffel', price: '€ 21,50' }
+      { name: 'Calamarata Rossini', description: 'Calamarata Nudeln mit Rinderstreifen und Champignons mit Cremiger Tomaten-Sahne-Sauce', price: '€ 19,50' },
+      { name: 'Tagliolini al Tartufo', description: 'Hauchdünne Bandnudeln in edler Butter-Trüffel-Parmesan-Sauce, krönend vollendet mit frisch gehobeltem Trüffel', price: '€ 21,50' },
+      { name: 'Gnocchi ripieni', description: 'Mit Trüffel-Ziegenkäse gefüllte Kartoffelnudeln in einer Cremigen Steinpilz-Sahne-Sauce', price: '€ 23,50' }
     ] },
     { category: 'Secondi', items: [
       { name: 'Medaglioni di Cinghiale al Vino Rosso e Prugne', description: 'Zarte Wildschweinmedaillons in edler Rotweinreduktion mit gedörrten Pflaumen auf Polenta, serviert mit Tagesbeilage', price: '€ 24,50' },
-      { name: 'Tonno al Sesamo', description: 'Kurz gebratenes Thunfischsteak im knusprigen Sesammantel an Rotweinreduktion und süß-sauer geschmorten Zwiebeln, begleitet von frischen Tagesbeilagen', price: '€ 26,50' },
-      { name: 'Guancia di manzo con Purea di Patate', description: 'Langsam geschmorte Rinderbäckchen in kräftiger Rotweinjus auf samtigem Kartoffelpüree und Gemüse.', price: '€ 28,50' }
+      { name: 'Tonno al Sesamo', description: 'Kurz gebratenes Thunfischsteak im knusprigen Sesammantel an Rotweinreduktion und geschmorten Zwiebeln, begleitet von frischen Tagesbeilagen', price: '€ 26,50' },
+      { name: 'Guancia di manzo', description: 'Langsam geschmorte Rinderbäckchen in kräftiger Rotweinjus auf Kartoffelspalten und Gemüse.', price: '€ 28,50' }
     ] },
     { category: 'Pizze', items: [
       { name: 'Pizza Calzone', description: 'Klassisch gefaltet, reichhaltig belegt mit fruchtiger Tomatensauce, schmelzendem Mozzarella, pikanter Salami und frischen Champignons', price: '€ 16,50' },
@@ -207,15 +207,15 @@ window.WEEKLY_MENU = {
       { name: 'Crema di Zucca', description: 'Velvety pumpkin cream soup, garnished with roasted pumpkin seeds', price: '€ 8,50' }
     ] },
     { category: 'First courses', items: [
-      { name: 'Cannelloni alla Zucca', description: 'Tender pasta rolls filled with pumpkin and ricotta in a creamy Gorgonzola sauce, finished with Mediterranean accents and crunchy crumble', price: '€ 16,50' },
       { name: 'Pasta con Tonno e Melanzane', description: 'Pasta with tender tuna, fried aubergine and fresh mint in a light cherry tomato and white wine sauce', price: '€ 17,50' },
-      { name: 'Risotto ai Porcini', description: 'Creamy Arborio rice with aromatic porcini mushrooms, fresh butter and fine Parmesan', price: '€ 19,50' },
-      { name: 'Tagliolini al Tartufo', description: 'Delicate ribbon pasta in a butter, truffle and Parmesan sauce, crowned with freshly shaved truffle', price: '€ 21,50' }
+      { name: 'Calamarata Rossini', description: 'Calamarata pasta with beef strips and mushrooms in a creamy tomato cream sauce', price: '€ 19,50' },
+      { name: 'Tagliolini al Tartufo', description: 'Delicate ribbon pasta in a butter, truffle and Parmesan sauce, crowned with freshly shaved truffle', price: '€ 21,50' },
+      { name: 'Gnocchi ripieni', description: 'Potato gnocchi filled with truffle and goat cheese in a creamy porcini mushroom cream sauce', price: '€ 23,50' }
     ] },
     { category: 'Main courses', items: [
       { name: 'Medaglioni di Cinghiale al Vino Rosso e Prugne', description: 'Tender wild boar medallions in a refined red wine reduction with dried plums on polenta, served with a fresh daily side', price: '€ 24,50' },
-      { name: 'Tonno al Sesamo', description: 'Quick-seared tuna steak in a crisp sesame crust with red wine reduction and sweet-and-sour braised onions, served with fresh daily sides', price: '€ 26,50' },
-      { name: 'Guancia di manzo con Purea di Patate', description: 'Slow-braised beef cheeks in a rich red wine jus, served with silky mashed potatoes and vegetables.', price: '€ 28,50' }
+      { name: 'Tonno al Sesamo', description: 'Quick-seared tuna steak in a crisp sesame crust with red wine reduction and braised onions, served with fresh daily sides', price: '€ 26,50' },
+      { name: 'Guancia di manzo', description: 'Slow-braised beef cheeks in a rich red wine jus, served with potato wedges and vegetables.', price: '€ 28,50' }
     ] },
     { category: 'Pizzas', items: [
       { name: 'Pizza Calzone', description: 'A classic folded pizza generously filled with fruity tomato sauce, melted mozzarella, spicy salami and fresh mushrooms', price: '€ 16,50' },
