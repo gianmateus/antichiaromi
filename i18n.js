@@ -190,8 +190,7 @@ window.WEEKLY_MENU = {
       { name: 'Gnocchi ripieni', description: 'Mit Trüffel-Ziegenkäse gefüllte Kartoffelnudeln in einer Cremigen Steinpilz-Sahne-Sauce', price: '€ 23,50' }
     ] },
     { category: 'Secondi', items: [
-      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Zarte Rinderfiletmedaillons in edler Rotweinreduktion mit dörren Pflaumen auf Polenta, serviert mit Tagesbeilage', price: '€ 27,50' },
-      { name: 'Tonno al Sesamo', description: 'Kurz gebratenes Thunfischsteak im knusprigen Sesammantel an Rotweinreduktion und geschmorten Zwiebeln, begleitet von frischen Tagesbeilagen', price: '€ 26,50' }
+      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Zarte Rinderfiletmedaillons in edler Rotweinreduktion mit dörren Pflaumen auf Polenta, serviert mit Tagesbeilage', price: '€ 27,50' }
     ] },
     { category: 'Pizze', items: [
       { name: 'Pizza Calzone', description: 'Klassisch gefaltet, reichhaltig belegt mit fruchtiger Tomatensauce, schmelzendem Mozzarella, pikanter Salami und frischen Champignons', price: '€ 16,50' },
@@ -199,7 +198,8 @@ window.WEEKLY_MENU = {
       { name: 'Pizza Bianca al Tartufo', description: 'Heller Pizzagenuss mit feiner Trüffelcreme, Mozzarella, herzhaftem Speck, Gorgonzola, frischen Champignons und hauchdünnen Parmesanraspeln', price: '€ 17,50' }
     ] },
     { category: 'Dolci', items: [
-      { name: 'Tartufo Affogato al Caffè', description: 'Halbgefrorene Delikatesse aus Kaffee- und Zabaionecreme mit flüssigem Kaffeekern, umhüllt von knusprigen Baiserstückchen, in heißem Espresso ertränkt', price: '€ 8,50' }
+      { name: 'Tartufo Affogato al Caffè', description: 'Halbgefrorene Delikatesse aus Kaffee- und Zabaionecreme mit flüssigem Kaffeekern, umhüllt von knusprigen Baiserstückchen, in heißem Espresso ertränkt', price: '€ 8,50' },
+      { name: 'Cannoli alla Siciliana', description: 'Knusprig ausgebackene Teigröllchen, traditionell gefüllt mit einer feinen Creme aus frischem Schafsricotta, verfeinert mit Schokoladentropfen', price: '€ 6,50' }
     ] }
   ],
   en: [
@@ -214,8 +214,7 @@ window.WEEKLY_MENU = {
       { name: 'Gnocchi ripieni', description: 'Potato gnocchi filled with truffle and goat cheese in a creamy porcini mushroom cream sauce', price: '€ 23,50' }
     ] },
     { category: 'Main courses', items: [
-      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Tender beef filet medallions in a refined red wine reduction with dried plums on polenta, served with a fresh daily side', price: '€ 27,50' },
-      { name: 'Tonno al Sesamo', description: 'Quick-seared tuna steak in a crisp sesame crust with red wine reduction and braised onions, served with fresh daily sides', price: '€ 26,50' }
+      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Tender beef filet medallions in a refined red wine reduction with dried plums on polenta, served with a fresh daily side', price: '€ 27,50' }
     ] },
     { category: 'Pizzas', items: [
       { name: 'Pizza Calzone', description: 'A classic folded pizza generously filled with fruity tomato sauce, melted mozzarella, spicy salami and fresh mushrooms', price: '€ 16,50' },
@@ -223,7 +222,8 @@ window.WEEKLY_MENU = {
       { name: 'Pizza Bianca al Tartufo', description: 'A white pizza with fine truffle cream, mozzarella, savory bacon, Gorgonzola, fresh mushrooms and delicate Parmesan shavings', price: '€ 17,50' }
     ] },
     { category: 'Desserts', items: [
-      { name: 'Tartufo Affogato al Caffè', description: 'A semi-frozen delight of coffee and zabaglione cream with a liquid coffee center, coated in crunchy meringue pieces and drowned in hot espresso', price: '€ 8,50' }
+      { name: 'Tartufo Affogato al Caffè', description: 'A semi-frozen delight of coffee and zabaglione cream with a liquid coffee center, coated in crunchy meringue pieces and drowned in hot espresso', price: '€ 8,50' },
+      { name: 'Cannoli alla Siciliana', description: 'Crispy fried pastry tubes, traditionally filled with a delicate fresh sheep’s ricotta cream and finished with chocolate chips', price: '€ 6,50' }
     ] }
   ]
 };
