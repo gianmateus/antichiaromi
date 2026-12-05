@@ -190,7 +190,8 @@ window.WEEKLY_MENU = {
       { name: 'Gnocchi ripieni', description: 'Mit Trüffel-Ziegenkäse gefüllte Kartoffelnudeln in einer Cremigen Steinpilz-Sahne-Sauce', price: '€ 23,50' }
     ] },
     { category: 'Secondi', items: [
-      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Zarte Rinderfiletmedaillons in edler Rotweinreduktion mit dörren Pflaumen auf Polenta, serviert mit Tagesbeilage', price: '€ 27,50' }
+      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Zarte Rinderfiletmedaillons in edler Rotweinreduktion mit dörren Pflaumen auf Polenta, serviert mit Tagesbeilage', price: '€ 27,50' },
+      { name: 'Tonno alla siciliana', description: 'Kurz gebratener Thunfisch im Rosakern an Oliven, Kapern und Cherrytomaten, serviert mit einer Beilage des Tages', price: '€ 26,50' }
     ] },
     { category: 'Pizze', items: [
       { name: 'Pizza Calzone', description: 'Klassisch gefaltet, reichhaltig belegt mit fruchtiger Tomatensauce, schmelzendem Mozzarella, pikanter Salami und frischen Champignons', price: '€ 16,50' },
@@ -214,7 +215,8 @@ window.WEEKLY_MENU = {
       { name: 'Gnocchi ripieni', description: 'Potato gnocchi filled with truffle and goat cheese in a creamy porcini mushroom cream sauce', price: '€ 23,50' }
     ] },
     { category: 'Main courses', items: [
-      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Tender beef filet medallions in a refined red wine reduction with dried plums on polenta, served with a fresh daily side', price: '€ 27,50' }
+      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Tender beef filet medallions in a refined red wine reduction with dried plums on polenta, served with a fresh daily side', price: '€ 27,50' },
+      { name: 'Tonno alla siciliana', description: 'Lightly seared tuna, pink in the center, with olives, capers and cherry tomatoes, served with the side of the day', price: '€ 26,50' }
     ] },
     { category: 'Pizzas', items: [
       { name: 'Pizza Calzone', description: 'A classic folded pizza generously filled with fruity tomato sauce, melted mozzarella, spicy salami and fresh mushrooms', price: '€ 16,50' },
