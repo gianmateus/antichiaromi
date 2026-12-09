@@ -6,6 +6,65 @@
   const loaderBar = loader.querySelector('i');
   const loaderPercent = loader.querySelector('b');
   const nav = document.querySelector('.nav');
+  const holidayDialog = document.getElementById('holiday-dialog');
+  const holidayPageMenus = document.querySelector('.holiday-page-menus');
+  holidayDialog.querySelectorAll('.holiday-menu').forEach(menu => {
+    const copy = menu.cloneNode(true);
+    copy.name = 'holiday-page-menus';
+    holidayPageMenus.append(copy);
+  });
+  const holidaySessionKey = 'antichi-aromi-holidays-2026-seen';
+  let holidaySeen = false;
+  try { holidaySeen = sessionStorage.getItem(holidaySessionKey) === '1'; } catch { /* Storage is optional. */ }
+  const holidayNotices = document.querySelectorAll('[data-holiday-notice]');
+  const holidayCopy = document.querySelectorAll('[data-holiday-copy]');
+  const holidayGerman = new Map(Array.from(
+    document.querySelectorAll('[data-i18n^="holiday."]'),
+    element => [element, element.innerHTML]
+  ));
+  const [seasonStart, closureEnd, christmasEnd, seasonEnd] = [
+    '2026-12-01T00:00:00+01:00',
+    '2026-12-26T00:00:00+01:00',
+    '2026-12-27T00:00:00+01:00',
+    '2027-01-01T00:00:00+01:00'
+  ].map(date => Date.parse(date));
+  const updateHoliday = lang => {
+    const now = Date.now();
+    const closureEnded = now >= closureEnd;
+    const christmasEnded = now >= christmasEnd;
+    const seasonActive = now >= seasonStart && now < seasonEnd;
+    holidayNotices.forEach(notice => { notice.hidden = !seasonActive; });
+    if (!seasonActive && holidayDialog.open) holidayDialog.close();
+    document.querySelector('[data-holiday-closure]').hidden = closureEnded;
+    document.querySelectorAll('[data-holiday-christmas]').forEach(element => { element.hidden = christmasEnded; });
+    holidayCopy.forEach(element => {
+      const field = element.dataset.holidayCopy;
+      const phase = christmasEnded ? 'Silvester' : closureEnded && field === 'notice' ? 'Christmas' : '';
+      element.dataset.i18n = `holiday.${field}${phase}`;
+    });
+    const dict = window.I18N[lang];
+    holidayGerman.forEach((german, element) => {
+      element.innerHTML = dict[element.dataset.i18n] ?? german;
+    });
+  };
+  const scheduleHolidayUpdate = () => {
+    const now = Date.now();
+    const nextChange = [seasonStart, closureEnd, christmasEnd, seasonEnd].find(date => date > now);
+    if (nextChange === undefined) return;
+    setTimeout(() => {
+      updateHoliday(getLang());
+      scheduleHolidayUpdate();
+    }, Math.min(nextChange - now, 86400000));
+  };
+  const openHoliday = () => {
+    if (holidayDialog.open || holidayNotices[0].hidden) return;
+    holidayDialog.showModal();
+    holidayDialog.scrollTop = 0;
+    holidaySeen = true;
+    try { sessionStorage.setItem(holidaySessionKey, '1'); } catch { /* Storage is optional. */ }
+  };
+  document.querySelectorAll('[data-holiday-open]').forEach(button => button.addEventListener('click', openHoliday));
+  holidayDialog.querySelector('.holiday-close').addEventListener('click', () => holidayDialog.close());
   const sommerpauseModal = document.getElementById('sommerpause');
   const sommerpauseEnds = new Date('2026-08-18T00:00:00').getTime();
   const shouldShowSommerpause = () => Boolean(sommerpauseModal) && Date.now() < sommerpauseEnds;
@@ -60,9 +119,10 @@
   };
 
   const applyTranslations = lang => {
+    updateHoliday(lang);
     document.documentElement.lang = lang;
     const dict = window.I18N[lang];
-    document.querySelectorAll('[data-i18n]').forEach(el => { const val = dict[el.dataset.i18n]; if (val !== undefined) el.innerHTML = val; });
+    document.querySelectorAll('[data-i18n]').forEach(el => { const val = dict[el.dataset.i18n]; if (!holidayGerman.has(el) && val !== undefined) el.innerHTML = val; });
     document.querySelectorAll('[data-i18n-attr]').forEach(el => {
       el.dataset.i18nAttr.split(';').forEach(pair => {
         const [attr, key] = pair.split(':');
@@ -124,6 +184,7 @@
 
   let currentLang = getLang();
   applyTranslations(currentLang);
+  scheduleHolidayUpdate();
   loadFullMenu(currentLang);
 
   document.querySelectorAll('.lang-toggle button').forEach(button => button.addEventListener('click', () => {
@@ -135,9 +196,17 @@
     loadFullMenu(lang);
   }));
 
+  const finishLoading = () => {
+    loader.remove();
+    if (!holidaySeen && !document.querySelector('.modal.open')) openHoliday();
+  };
+  const loadingDeadline = setTimeout(finishLoading, 6000);
   const removeLoader = () => {
-    if (!loader) return;
-    gsap.to(loader, { autoAlpha: 0, duration: .45, onComplete: () => loader.remove() });
+    if (!loader.isConnected) return;
+    clearTimeout(loadingDeadline);
+    gsap.to(loader, { autoAlpha: 0, duration: .45, onComplete: () => {
+      finishLoading();
+    } });
   };
 
   const loadVideo = async () => {
@@ -221,5 +290,10 @@
     document.querySelectorAll('.reserve').forEach(button => button.addEventListener('pointerleave', () => gsap.to(button, { x: 0, y: 0, duration: .7, ease: 'elastic.out(1,.35)' })));
     window.addEventListener('pointerdown', () => video.play().then(() => video.pause()).catch(() => {}), { once: true });
   };
-  loadVideo();
+  if (window.gsap && window.ScrollTrigger && window.Lenis) {
+    loadVideo();
+  } else {
+    clearTimeout(loadingDeadline);
+    finishLoading();
+  }
 })();

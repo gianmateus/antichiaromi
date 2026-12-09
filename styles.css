@@ -15,3 +15,98 @@
 .modal-flyer .modal-flyer-close{position:absolute;top:12px;right:12px;z-index:20;width:38px;height:38px;border-radius:50%;background:rgba(13,16,10,.72);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.28);color:#fff;font:26px/1 var(--sans);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s,background .2s,color .2s;box-shadow:0 4px 14px rgba(0,0,0,.45);padding:0}
 .modal-flyer .modal-flyer-close:hover{background:var(--rust);transform:scale(1.08);color:#fff}
 @media(max-width:700px){.modal-flyer{padding:10px}.modal-flyer-dialog{max-width:94vw;max-height:92vh;border-radius:12px}.modal-flyer-media img{max-height:92vh}.modal-flyer .modal-flyer-close{top:10px;right:10px;width:34px;height:34px;font-size:22px}}
+
+/* December 2026 holiday notice */
+[data-holiday-notice][hidden] { display: none; }
+.holiday-hero, .holiday-banner button {
+  appearance: none;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  color: inherit;
+  cursor: pointer;
+}
+.holiday-hero { margin-inline-start: 20px; color: var(--sun); }
+.holiday-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding: 22px 6vw;
+  background: var(--ink);
+  color: var(--cream);
+}
+.holiday-banner p { margin: 0; font: 500 25px/1.1 var(--serif); }
+.holiday-banner small { color: var(--sun); }
+.holiday-banner button { color: var(--sun); }
+.holiday-dialog {
+  width: min(760px, calc(100% - 24px));
+  max-height: 90dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  padding: 0;
+  background: var(--cream);
+  color: var(--ink);
+  box-shadow: 0 30px 100px rgba(0,0,0,.38);
+}
+.holiday-dialog::backdrop { background: rgba(13,16,10,.76); backdrop-filter: blur(8px); }
+html:has(.holiday-dialog[open]) { overflow: hidden; }
+.holiday-content { position: relative; padding: clamp(24px, 6vw, 56px); padding-top: clamp(46px, 6vw, 56px); }
+.holiday-close { width: 44px; height: 44px; top: 4px; right: 4px; }
+.holiday-content h2 { font-size: clamp(33px, 7vw, 62px); margin-bottom: 26px; }
+.holiday-label { margin-bottom: 8px; }
+.holiday-hours { margin: 0 0 20px; }
+.holiday-hours div { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); padding: 10px 0; }
+.holiday-hours dd { margin: 0; font: 12px/1.8 var(--mono); white-space: nowrap; }
+.holiday-hours div:first-child dd { color: var(--rust); }
+.holiday-menu { margin-bottom: 24px; }
+.holiday-menu summary { font-size: clamp(23px, 5vw, 33px); padding: 12px 0; }
+.holiday-menu summary strong { font-weight: inherit; }
+.holiday-menu > p { font-size: 13px; }
+.holiday-dishes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; padding: 14px 0; }
+.holiday-dishes h4 { margin: 0 0 8px; }
+.holiday-dishes article { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+.holiday-dishes h5 { margin: 0; font: 500 17px/1.2 var(--serif); }
+.holiday-dishes b { font: 11px/1.6 var(--mono); white-space: nowrap; }
+.holiday-dishes p { grid-column: 1 / -1; margin: 0; font-size: 12px; }
+@media (max-width: 600px) {
+  .holiday-hero { margin-inline-start: 0; }
+  .holiday-dishes { grid-template-columns: 1fr; }
+}
+
+.holiday-hours [hidden] { display: none; }
+.holiday-menu + .holiday-menu { margin-top: -12px; }
+.holiday-menu[hidden] + .holiday-menu { margin-top: 0; }
+.holiday-menu summary { gap: 12px; }
+.holiday-set-menu {
+  grid-column: 1 / -1;
+  background: var(--paper);
+  padding: clamp(14px, 4vw, 24px);
+}
+.holiday-set-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.holiday-set-heading h4 { font: 500 23px/1.1 var(--serif); }
+.holiday-set-menu dl { margin: 8px 0 0; }
+.holiday-set-menu dl div { border-top: 1px solid var(--line); padding: 8px 0; }
+.holiday-set-menu dt { color: var(--rust); font: 11px var(--mono); text-transform: uppercase; }
+.holiday-set-menu dd { margin: 2px 0 0; font-size: 13px; }
+.holiday-page-menus {
+  padding: clamp(16px, 4vw, 36px);
+  margin-bottom: clamp(24px, 4vw, 40px);
+  background: var(--cream);
+}
+.holiday-page-menus .holiday-menu {
+  margin: 0;
+}
+.holiday-page-menus .holiday-menu:last-child {
+  border-bottom: 0;
+}
+.holiday-page-menus .holiday-menu summary {
+  padding-block: 16px;
+}

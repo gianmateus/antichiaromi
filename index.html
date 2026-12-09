@@ -39,12 +39,21 @@
         <h1>Antichi<br><i>Aromi</i></h1>
         <p class="hero-lede" data-i18n="hero.lede">Sizilianische Küche, die nach Sonne, Meer und einem langen Abend am Tisch schmeckt.</p>
         <a class="text-link" href="#speisekarte" data-i18n="hero.menuLink">Speisekarte entdecken <span>↓</span></a>
+        <button type="button" class="text-link holiday-hero" data-holiday-notice data-holiday-open hidden aria-haspopup="dialog" aria-controls="holiday-dialog"><span data-holiday-copy="title" data-i18n="holiday.title">Weihnachten &amp; Silvester</span> <span aria-hidden="true">↗</span></button>
       </div>
       <div class="scene scene-one"><span>01</span><p data-i18n="hero.scene1">Pecorino,<br>frisch gerieben.</p></div>
       <div class="scene scene-two"><span>02</span><p data-i18n="hero.scene2">Die Carbonara.<br>Ganz pur.</p></div>
       <div class="scene scene-three"><span>03</span><p data-i18n="hero.scene3">Mit Liebe<br>vollendet.</p></div>
       <div class="scene scene-four"><span>04</span><p data-i18n="hero.scene4">Benvenuti<br>bei Antichi Aromi.</p></div>
     </section>
+
+    <aside class="holiday-banner" data-holiday-notice hidden>
+      <div>
+        <p data-holiday-copy="title" data-i18n="holiday.title">Weihnachten &amp; Silvester</p>
+        <small data-holiday-copy="notice" data-i18n="holiday.notice">21.–25. Dezember geschlossen</small>
+      </div>
+      <button type="button" class="text-link" data-holiday-open aria-haspopup="dialog" aria-controls="holiday-dialog" data-i18n="holiday.open">Menü &amp; Öffnungszeiten <span aria-hidden="true">↗</span></button>
+    </aside>
 
     <section class="intro section">
       <p class="eyebrow">La nostra casa</p>
@@ -90,6 +99,7 @@
           <article><div class="weekly-item-head"><h4>Cannoli alla Siciliana</h4><b>€ 6,50</b></div><p>Knusprig ausgebackene Teigröllchen, traditionell gefüllt mit einer feinen Creme aus frischem Schafsricotta, verfeinert mit Schokoladentropfen</p></article>
         </div>
       </div></div>
+      <div class="holiday-page-menus" data-holiday-notice hidden></div>
       <div class="menu-list">
         <details open><summary>Antipasti <span>+</span></summary><div class="menu-items">
           <p><b>Mozzarella di bufala alla caprese</b><span>12,50 €</span><small>Büffelmozzarella, Tomaten und Basilikum</small></p><p><b>Antipasto dell'orto</b><span>12,50 €</span><small>Gegrilltes Gemüse, Ziegenkäse und Rucola</small></p><p><b>Bietola rossa con caprino</b><span>13,50 €</span><small>Rote-Bete-Carpaccio mit Ziegenkäse und Walnüssen</small></p><p><b>Vitello tonnato</b><span>14,50 €</span><small>Dünne Kalbfleischscheiben mit Thunfischsauce</small></p><p><b>Carpaccio di manzo</b><span>15,00 €</span><small>Rinder-Carpaccio mit Rucola und Parmesan</small></p><p><b>Antipasto Italiano per due</b><span>29,50 €</span><small>Gemischte italienische Vorspeisen für zwei Personen</small></p>
@@ -107,6 +117,79 @@
     <section id="kontakt" class="contact section"><p class="eyebrow">Prenzlauer Berg</p><h2 data-i18n="contact.heading">Ihr Tisch wartet<br>schon auf Sie.</h2><div class="contact-grid"><address><span data-i18n="contact.addressLabel">Adresse</span>Greifenhagener Str. 38<br>10437 Berlin<a href="https://maps.google.com/?q=Greifenhagener+Str.+38,+10437+Berlin" target="_blank" rel="noopener" data-i18n="contact.routeLink">Route öffnen ↗</a></address><div class="contact-details"><p data-i18n="contact.hours"><span>Öffnungszeiten</span>Di–Sa <b>17:00–23:00</b><br>So <b>16:00–23:00</b><br>Mo <b>Ruhetag</b></p><div><span data-i18n="contact.contactLabel">Kontakt</span><a href="tel:+493084513261">+49 30 84513261</a><a href="mailto:info@antichi-aromi.de">info@antichi-aromi.de</a></div></div></div><div class="contact-actions"><a class="reserve large-reserve" href="https://reservierung.gastroguide.de/Trattoria%20Antichi%20Aromi/279315" target="_blank" rel="noopener" data-i18n="contact.reserveCta">Jetzt Tisch reservieren <span>↗</span></a><a class="instagram" href="https://www.instagram.com/antichi_aromi_berlin/" target="_blank" rel="noopener">Instagram <span>↗</span></a></div></section>
   </main>
   <footer><a class="wordmark" href="#top">Antichi <em>Aromi</em></a><p data-i18n="footer.tagline">Sizilianische Küche in Berlin</p><a href="https://www.instagram.com/antichi_aromi_berlin/" target="_blank" rel="noopener">Instagram ↗</a><small>© 2026 Antichi Aromi</small><div class="legal-links"><button data-modal="pasta-week" data-i18n="footer.pastaWeek">Pasta Week Special</button><button data-modal="impressum" data-i18n="footer.impressum">Impressum</button><button data-modal="datenschutz" data-i18n="footer.datenschutz">Datenschutz</button></div></footer>
+  <dialog id="holiday-dialog" class="holiday-dialog" aria-labelledby="holiday-title" data-lenis-prevent>
+    <div class="holiday-content">
+      <button type="button" class="modal-close holiday-close" aria-label="Schließen" data-i18n-attr="aria-label:common.close" autofocus>×</button>
+      <p class="eyebrow">Antichi Aromi · 2026</p>
+      <h2 id="holiday-title" data-holiday-copy="title" data-i18n="holiday.title">Weihnachten &amp; Silvester</h2>
+      <h3 class="eyebrow holiday-label" data-i18n="holiday.hours">Öffnungszeiten im Dezember</h3>
+      <dl class="holiday-hours">
+        <div data-holiday-closure><dt data-i18n="holiday.closedDates">21.–25. Dezember</dt><dd data-i18n="holiday.closed">Geschlossen</dd></div>
+        <div data-holiday-christmas><dt data-i18n="holiday.christmas">26. Dezember · Weihnachten</dt><dd>17:00–23:00</dd></div>
+        <div><dt data-i18n="holiday.newYear">31. Dezember · Silvester</dt><dd>17:00–22:00</dd></div>
+      </dl>
+      <details class="holiday-menu" name="holiday-menus" data-holiday-christmas>
+        <summary><strong data-i18n="holiday.menu">Weihnachten – Festtags-Speisekarte</strong><span aria-hidden="true">+</span></summary>
+        <p data-i18n="holiday.menuDates">26. Dezember 2026 · Weihnachten</p>
+        <div class="holiday-dishes">
+          <section>
+            <h4 class="eyebrow">Antipasti</h4>
+            <article><h5 data-i18n="holiday.dish1">Vitello Tonnato „Feste d’Inverno“</h5><b>16,50 €</b><p data-i18n="holiday.desc1">Zart gegartes Kalbfleisch an cremiger Thunfisch-Kapern-Sauce, dazu eingelegte rote Zwiebeln, knusprige Kapernäpfel und geröstetes Ciabatta.</p></article>
+            <article><h5>Caponata di Melanzane &amp; Burrata</h5><b>16,50 €</b><p data-i18n="holiday.desc2">Traditionell geschmorte Auberginen mit Tomaten, Sellerie, Zwiebeln, grünen Oliven, Kapern und einem Hauch süß-saurer Note auf cremiger Burrata, dazu geröstetes Brot und frisches Basilikum.</p></article>
+          </section>
+          <section>
+            <h4 class="eyebrow">Primi Piatti (Pasta)</h4>
+            <article><h5 data-i18n="holiday.dish3">Hausgemachte Tagliolini al Tartufo</h5><b>24,50 €</b><p data-i18n="holiday.desc3">Feine Eiernudeln in samtiger Butter-Parmesan-Emulsion mit frisch gehobeltem Wintertrüffel.</p></article>
+            <article><h5>Pappardelle al Ragù di Cinghiale</h5><b>22,50 €</b><p data-i18n="holiday.desc4">Breite Bandnudeln mit kräftig geschmortem Wildschweinragout, verfeinert mit Rosmarin, Wacholder, einem Hauch Lorbeer und frisch geriebenem Pecorino.</p></article>
+          </section>
+          <section>
+            <h4 class="eyebrow" data-i18n="holiday.main">Secondi Piatti (Fisch &amp; Fleisch)</h4>
+            <article><h5 data-i18n="holiday.dish5">Gebratenes Doradenfilet auf der Haut</h5><b>27,50 €</b><p data-i18n="holiday.desc5">Knusprig gebraten auf sautiertem Babyspinat und feinem Kartoffelpüree, dazu eine aromatische Weißwein-Zitronen-Butter.</p></article>
+            <article><h5 data-i18n="holiday.dish6">Geschmorte Rinderbäckchen in Nero-d’Avola-Reduktionsjus</h5><b>31,50 €</b><p data-i18n="holiday.desc6">Langsam geschmort bis zur perfekten Zartheit in einem aromatischen Nero-d’Avola-Reduktionsjus, dazu feines Kartoffelpüree und glasierte Karotten mit Thymian.</p></article>
+            <article><h5 data-i18n="holiday.dish7">Pizza mit Spanferkelschinken und Burrata-Jus</h5><b>16,50 €</b><p data-i18n="holiday.desc7">Im Steinofen gebackene Pizza mit Burrata-Mozzarella, Spanferkelschinken, Parmesanraspeln und frischem mediterranem Rosmarin.</p></article>
+          </section>
+          <section>
+            <h4 class="eyebrow">Dolce</h4>
+            <article><h5 data-i18n="holiday.dish8">Warmes Schokoladentörtchen mit flüssigem Kern</h5><b>10,50 €</b><p data-i18n="holiday.desc8">Dazu Vanillecreme, karamellisierte Orangenscheiben und gehobelte Mandeln.</p></article>
+          </section>
+        </div>
+      </details>
+      <details class="holiday-menu" name="holiday-menus">
+        <summary><strong data-i18n="holiday.silvesterMenu">Silvesterabend – Speisekarte</strong><span aria-hidden="true">+</span></summary>
+        <p data-i18n="holiday.silvesterDate">31. Dezember 2026</p>
+        <div class="holiday-dishes">
+          <section>
+            <h4 class="eyebrow">Antipasti</h4>
+            <article><h5>Carpaccio di Manzo al Tartufo &amp; Melograno</h5><b>19,50 €</b><p data-i18n="holiday.nyDesc1">Dünn geschnittenes Rinderfilet-Carpaccio mit weißem Trüffelöl, Granatapfelkernen, gerösteten Pinienkernen, gehobeltem Parmigiano Reggiano und Feldsalat.</p></article>
+            <article><h5>Tonno Scottato al Sesamo con Salsa agli Agrumi e Insalata di Campo</h5><b>21,00 €</b><p data-i18n="holiday.nyDesc2">Kurz im Sesammantel angebratener Thunfisch (innen rosa) auf feinem Zitrus-Dressing, Feldsalat und geröstetem Sesam.</p></article>
+          </section>
+          <section>
+            <h4 class="eyebrow">Primi</h4>
+            <article><h5>Gnocchi Ripieni al Tartufo e Caprino in Salsa al Tartufo</h5><b>24,50 €</b><p data-i18n="holiday.nyDesc3">Gefüllte Gnocchi mit Trüffel-Ziegenkäse in einer feinen Trüffelsauce.</p></article>
+            <article><h5>Tagliolini al Limone, Gamberi Rossi &amp; Bottarga</h5><b>26,50 €</b><p data-i18n="holiday.nyDesc4">Frische feine Bandnudeln mit gegrillten Rotgarnelen, Zitronen-Abrieb, Knoblauch, Chili und geriebener Bottarga.</p></article>
+          </section>
+          <section>
+            <h4 class="eyebrow">Secondi</h4>
+            <article><h5>Filetto di Manzo con Riduzione al Vino Rosso e Prugne</h5><b>31,50 €</b><p data-i18n="holiday.nyDesc5">Zartes Rinderfiletmedaillon an einer kräftigen Rotweinreduktion und Pflaumen, dazu feines Kartoffelpüree und glasiertes Wurzelgemüse.</p></article>
+            <article><h5>Filetto di Branzino al Forno con Finocchio, Olive Taggiasche e Agrumi</h5><b>31,50 €</b><p data-i18n="holiday.nyDesc6">Sanft im Ofen gegartes Wolfsbarschfilet auf geschmortem Fenchel und zartem Babyspinat, mit Taggiasca-Oliven, Kirschtomaten und einer feinen Zitrus-Weißwein-Emulsion.</p></article>
+          </section>
+          <section>
+            <h4 class="eyebrow">Dolce</h4>
+            <article><h5>Cheesecake ai Frutti di Bosco</h5><b>10,50 €</b><p data-i18n="holiday.nyDesc7">Cremiger Cheesecake auf feinem Keksboden, serviert mit einem fruchtigen Waldbeerenspiegel und frischen Beeren.</p></article>
+          </section>
+          <section class="holiday-set-menu">
+            <div class="holiday-set-heading"><h4 data-i18n="holiday.nySet">Silvester-Menü in 3 Gängen</h4><b>58,00 €</b></div>
+            <dl>
+              <div><dt>Antipasto</dt><dd>Tonno Scottato al Sesamo con Salsa agli Agrumi e Rucola</dd></div>
+              <div><dt>Secondo</dt><dd>Filetto di Manzo con Riduzione al Vino Rosso e Prugne</dd></div>
+              <div><dt>Dolce</dt><dd>Cheesecake ai Frutti di Bosco</dd></div>
+            </dl>
+          </section>
+        </div>
+      </details>
+      <a class="reserve" href="https://reservierung.gastroguide.de/Trattoria%20Antichi%20Aromi/279315" target="_blank" rel="noopener" data-i18n="nav.reserve">Tisch reservieren <span>↗</span></a>
+    </div>
+  </dialog>
   <div class="modal modal-flyer" id="pasta-week" aria-hidden="true"><div class="modal-flyer-dialog" role="dialog" aria-modal="true" aria-label="True Italian Pasta Week 2026 im Antichi Aromi" data-i18n-attr="aria-label:pastaWeek.title" data-lenis-prevent><button class="modal-close modal-flyer-close" aria-label="Schließen" data-i18n-attr="aria-label:common.close" title="Schließen">&times;</button><div class="modal-flyer-media"><img src="assets/images/pasta-week.jpg" alt="True Italian Pasta Week 2026 im Antichi Aromi" data-i18n-attr="alt:pastaWeek.alt" width="1080" height="1440" /></div></div></div>
   <div class="modal" id="familienfeier" aria-hidden="true"><section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="familienfeier-title" data-lenis-prevent><button class="modal-close" aria-label="Schließen" data-i18n-attr="aria-label:common.close">×</button><p class="eyebrow">Aktuelle Information</p><h2 id="familienfeier-title">Betrieb am 22.08.2026 geschlossen</h2><p>Liebe Kundinnen und Kunden,</p><p>am Samstag, den 22.08.2026, bleibt unser Geschäft wegen einer familieninternen Feier geschlossen.</p><p>Ab dem nächsten regulären Öffnungstag sind wir wie gewohnt wieder für Sie da!</p><p>Vielen Dank für Ihr Verständnis.</p><p><em>Herzliche Grüße</em></p><p><em>Ihr Team</em></p></section></div>
   <div class="modal" id="sommerpause" aria-hidden="true"><section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="sommerpause-title" data-lenis-prevent><button class="modal-close" aria-label="Schließen" data-i18n-attr="aria-label:common.close">×</button><p class="eyebrow" data-i18n="sommerpause.eyebrow">Aktuelle Information</p><h2 id="sommerpause-title" data-i18n="sommerpause.title">Sommerpause – Wir sind bald wieder für euch da!</h2><p data-i18n="sommerpause.p1">Liebe Stammgäste und Besucher,</p><p data-i18n="sommerpause.p2">auch wir gönnen uns eine kleine Auszeit! Vom 03.08. bis zum 17.08. bleibt unser Betrieb wegen Urlaub geschlossen.</p><p data-i18n="sommerpause.p3">Ab Dienstag, dem 18. August, sind wir wieder wie gewohnt für euch da. Wir wünschen euch eine wunderbare Sommerzeit und freuen uns auf ein Wiedersehen!</p></section></div>
