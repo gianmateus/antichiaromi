@@ -223,20 +223,19 @@ window.I18N = {
 window.WEEKLY_MENU = {
   de: [
     { category: 'Antipasti', items: [
-      { name: 'Pollo ruspante', description: 'Gegrillter Maishähnchen Tranchiert auf Rucola, Cherrytomaten und Parmesan-Raspeln', price: '€ 16,50' }
+      { name: 'Pollo ruspante', description: 'Gegrillter Maishähnchen tranchiert auf Rucola, Cherrytomaten und Parmesan-Raspeln', price: '€ 16,50' }
     ] },
     { category: 'Primi piatti', items: [
-      { name: 'Cannelloni alla Zucca e Ricotta', description: 'Mit Büffel-Ricotta und Kürbis gefüllte Teigröllchen auf Gorgonzola-Sauce und Orangen-Abrieb', price: '€ 14,50' },
       { name: 'Pasta con Tonno e Melanzane', description: 'Pasta mit zartem Thunfisch, gebratenen Auberginen und frischer Minze in einer leichten Cherrytomaten-Weißwein-Sauce', price: '€ 17,50' },
       { name: 'Pasta alla Rosario', description: 'Pasta mit Rinderfiletstreifen und Champignons mit Cremiger Tomaten-Sahne-Sauce', price: '€ 19,50' },
       { name: 'Tagliolini al Tartufo', description: 'Hauchdünne Bandnudeln in edler Butter-Trüffel-Parmesan-Sauce, krönend vollendet mit frisch gehobeltem Trüffel', price: '€ 21,50' },
       { name: 'Gnocchi ripieni', description: 'Mit Trüffel-Ziegenkäse gefüllte Kartoffelnudeln in einer Cremigen Steinpilz-Sahne-Sauce', price: '€ 23,50' }
     ] },
     { category: 'Secondi', items: [
-      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Zarte Rinderfiletmedaillons in edler Rotweinreduktion mit dörren Pflaumen auf Polenta, serviert mit Tagesbeilage', price: '€ 27,50' },
-      { name: 'Tonno alla siciliana', description: 'Kurz gebratener Thunfisch im Rosakern an Oliven, Kapern und Cherrytomaten, serviert mit einer Beilage des Tages', price: '€ 26,50' }
+      { name: 'Filetto di maiale al Vino Rosso e Prugne', description: 'Zarte Schweinefiletmedaillons in edler Rotweinreduktion mit dörren Pflaumen auf Polenta, serviert mit Tagesbeilage', price: '€ 24,50' }
     ] },
     { category: 'Pizze', items: [
+      { name: 'Pizza Porchetta', description: 'Belegt mit Mozzarella, Spanferkel-Scheiben, Kartoffeln, Parmesanraspeln und frischen Rosmarin', price: '€ 16,00' },
       { name: 'Pizza Calzone', description: 'Klassisch gefaltet, reichhaltig belegt mit fruchtiger Tomatensauce, schmelzendem Mozzarella, pikanter Salami und frischen Champignons', price: '€ 16,50' },
       { name: 'Pizza Salsiccia', description: 'Belegt mit fruchtiger Tomatensauce, cremiger Burrata, würziger italienischer Salsiccia, knackigem Rucola und Cherrytomaten', price: '€ 17,00' },
       { name: 'Pizza Bianca al Tartufo', description: 'Heller Pizzagenuss mit feiner Trüffelcreme, Mozzarella, herzhaftem Speck, Gorgonzola, frischen Champignons und hauchdünnen Parmesanraspeln', price: '€ 17,50' }
@@ -251,17 +250,16 @@ window.WEEKLY_MENU = {
       { name: 'Pollo ruspante', description: 'Grilled free-range chicken, sliced over arugula, cherry tomatoes and Parmesan shavings', price: '€ 16,50' }
     ] },
     { category: 'First courses', items: [
-      { name: 'Cannelloni alla Zucca e Ricotta', description: 'Pasta rolls filled with buffalo ricotta and pumpkin, served on Gorgonzola sauce with orange zest', price: '€ 14,50' },
       { name: 'Pasta con Tonno e Melanzane', description: 'Pasta with tender tuna, fried aubergine and fresh mint in a light cherry tomato and white wine sauce', price: '€ 17,50' },
       { name: 'Pasta alla Rosario', description: 'Pasta with beef tenderloin strips and mushrooms in a creamy tomato cream sauce', price: '€ 19,50' },
       { name: 'Tagliolini al Tartufo', description: 'Delicate ribbon pasta in a butter, truffle and Parmesan sauce, crowned with freshly shaved truffle', price: '€ 21,50' },
       { name: 'Gnocchi ripieni', description: 'Potato gnocchi filled with truffle and goat cheese in a creamy porcini mushroom cream sauce', price: '€ 23,50' }
     ] },
     { category: 'Main courses', items: [
-      { name: 'Filetto di manzo al Vino Rosso e Prugne', description: 'Tender beef filet medallions in a refined red wine reduction with dried plums on polenta, served with a fresh daily side', price: '€ 27,50' },
-      { name: 'Tonno alla siciliana', description: 'Lightly seared tuna, pink in the center, with olives, capers and cherry tomatoes, served with the side of the day', price: '€ 26,50' }
+      { name: 'Filetto di maiale al Vino Rosso e Prugne', description: 'Tender pork filet medallions in a refined red wine reduction with dried plums on polenta, served with the side of the day', price: '€ 24,50' }
     ] },
     { category: 'Pizzas', items: [
+      { name: 'Pizza Porchetta', description: 'Topped with mozzarella, slices of suckling pig, potatoes, Parmesan shavings and fresh rosemary', price: '€ 16,00' },
       { name: 'Pizza Calzone', description: 'A classic folded pizza generously filled with fruity tomato sauce, melted mozzarella, spicy salami and fresh mushrooms', price: '€ 16,50' },
       { name: 'Pizza Salsiccia', description: 'Topped with fruity tomato sauce, creamy burrata, savory Italian salsiccia, crisp arugula and cherry tomatoes', price: '€ 17,00' },
       { name: 'Pizza Bianca al Tartufo', description: 'A white pizza with fine truffle cream, mozzarella, savory bacon, Gorgonzola, fresh mushrooms and delicate Parmesan shavings', price: '€ 17,50' }
