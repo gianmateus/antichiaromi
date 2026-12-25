@@ -1,5 +1,6 @@
 window.I18N = {
   de: {
+    'holiday.dish1': 'Vitello Tonnato Natalizio',
     'holiday.title': 'Weihnachten &amp; Silvester',
     'holiday.titleSilvester': 'Silvester',
     'holiday.notice': '21.–25. Dezember geschlossen',
@@ -117,7 +118,7 @@ window.I18N = {
     'holiday.nyDesc7': 'Creamy cheesecake on a biscuit base, served with forest berry coulis and fresh berries.',
     'holiday.nySet': 'Three-course New Year’s Eve menu',
     'holiday.main': 'Secondi Piatti (Fish &amp; Meat)',
-    'holiday.dish1': 'Vitello Tonnato “Feste d’Inverno”',
+    'holiday.dish1': 'Vitello Tonnato Natalizio',
     'holiday.desc1': 'Tender veal with creamy tuna and caper sauce, pickled red onions, crispy caper berries and toasted croutons.',
     'holiday.desc2': 'Aubergine salad, sweet and sour, with tomatoes, celery, onions, olives and capers on toasted ciabatta with creamy burrata.',
     'holiday.dish3': 'Homemade Tagliolini al Tartufo',
