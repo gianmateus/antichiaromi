@@ -157,7 +157,7 @@ window.I18N = {
     'menu.heading': 'The Menu.',
     'menu.note': 'All prices in euros. Feel free to ask us about allergens and vegetarian options.',
     'weekly.eyebrow': 'Recommendations',
-    'weekly.heading': 'Our Recommendations<br>from the kitchen.',
+    'weekly.heading': 'Our recommendations<br>from the kitchen.',
     'story.alt': 'The interior of Antichi Aromi',
     'story.eyebrow': 'Authentic & family-run',
     'story.quote': '“Every visit here becomes a little piece of vacation.”',
@@ -224,50 +224,38 @@ window.I18N = {
 window.WEEKLY_MENU = {
   de: [
     { category: 'Antipasti', items: [
-      { name: 'Pollo ruspante', description: 'Gegrillter Maishähnchen tranchiert auf Rucola, Cherrytomaten und Parmesan-Raspeln', price: '€ 16,50' }
+      { name: 'Vitello Tonnato Natalizio', description: 'Zart gegartes Kalbfleisch an cremiger Thunfisch-Kapern-Sauce, dazu eingelegte rote Zwiebeln, knusprige Kapernäpfel und geröstete Kroutons.', price: '€ 16,50' },
+      { name: 'Caponata di Melanzane & Burrata', description: 'Auberginen-Salat, Süß Sauer, mit Tomaten, Sellerie, Zwiebeln, Oliven und Kapern auf geröstetes Ciabatta und cremiger Burrata.', price: '€ 16,50' }
     ] },
     { category: 'Primi piatti', items: [
-      { name: 'Pasta con Tonno e Melanzane', description: 'Pasta mit zartem Thunfisch, gebratenen Auberginen und frischer Minze in einer leichten Cherrytomaten-Weißwein-Sauce', price: '€ 17,50' },
-      { name: 'Pasta alla Rosario', description: 'Pasta mit Rinderfiletstreifen und Champignons mit Cremiger Tomaten-Sahne-Sauce', price: '€ 19,50' },
-      { name: 'Tagliolini al Tartufo', description: 'Hauchdünne Bandnudeln in edler Butter-Trüffel-Parmesan-Sauce, krönend vollendet mit frisch gehobeltem Trüffel', price: '€ 21,50' },
-      { name: 'Gnocchi ripieni', description: 'Mit Trüffel-Ziegenkäse gefüllte Kartoffelnudeln in einer Cremigen Steinpilz-Sahne-Sauce', price: '€ 23,50' }
+      { name: 'Hausgemachte Tagliolini al Tartufo', description: 'Feine Eiernudeln in samtiger Butter-Parmesan-Emulsion mit frisch gehobeltem Wintertrüffel.', price: '€ 24,50' },
+      { name: 'Pappardelle al Ragù di Cinghiale', description: 'Breite Bandnudeln mit kräftig geschmortem Wildschweinragout, verfeinert mit Rosmarin, Wacholder, Lorbeer und frisch geriebenem Pecorino.', price: '€ 22,50' }
     ] },
     { category: 'Secondi', items: [
-      { name: 'Filetto di maiale al Vino Rosso e Prugne', description: 'Zarte Schweinefiletmedaillons in edler Rotweinreduktion mit dörren Pflaumen auf Polenta, serviert mit Tagesbeilage', price: '€ 24,50' }
-    ] },
-    { category: 'Pizze', items: [
-      { name: 'Pizza Porchetta', description: 'Belegt mit Mozzarella, Spanferkel-Scheiben, Kartoffeln, Parmesanraspeln und frischen Rosmarin', price: '€ 16,00' },
-      { name: 'Pizza Calzone', description: 'Klassisch gefaltet, reichhaltig belegt mit fruchtiger Tomatensauce, schmelzendem Mozzarella, pikanter Salami und frischen Champignons', price: '€ 16,50' },
-      { name: 'Pizza Salsiccia', description: 'Belegt mit fruchtiger Tomatensauce, cremiger Burrata, würziger italienischer Salsiccia, knackigem Rucola und Cherrytomaten', price: '€ 17,00' },
-      { name: 'Pizza Bianca al Tartufo', description: 'Heller Pizzagenuss mit feiner Trüffelcreme, Mozzarella, herzhaftem Speck, Gorgonzola, frischen Champignons und hauchdünnen Parmesanraspeln', price: '€ 17,50' }
+      { name: 'Gebratenes Doradenfilet', description: 'Auf sautiertem Babyspinat und feinem Kartoffelpüree, dazu eine aromatische Weißwein-Zitronen-Butter.', price: '€ 27,50' },
+      { name: 'Geschmorte Rinderbäckchen', description: 'Langsam geschmort bis zur perfekten Zartheit in einer aromatischen Rotwein-Reduktion, dazu Kartoffelpüree und glasierte Karotten mit Thymian.', price: '€ 31,50' },
+      { name: 'Pizza mit Spanferkelschinken und Burrata-Jus', description: 'Im Steinofen gebackene Pizza mit Burrata-Mozzarella, Spanferkelschinken, Parmesanraspeln und frischem mediterranem Rosmarin.', price: '€ 16,50' }
     ] },
     { category: 'Dolci', items: [
-      { name: 'Tartufo Affogato al Caffè', description: 'Halbgefrorene Delikatesse aus Kaffee- und Zabaionecreme mit flüssigem Kaffeekern, umhüllt von knusprigen Baiserstückchen, in heißem Espresso ertränkt', price: '€ 8,50' },
-      { name: 'Cannoli alla Siciliana', description: 'Knusprig ausgebackene Teigröllchen, traditionell gefüllt mit einer feinen Creme aus frischem Schafsricotta, verfeinert mit Schokoladentropfen', price: '€ 6,50' }
+      { name: 'Warmes Schokoladentörtchen mit weichem Kern', description: 'Dazu Vanillecreme und geröstete Mandeln.', price: '€ 10,50' }
     ] }
   ],
   en: [
     { category: 'Appetizers', items: [
-      { name: 'Pollo ruspante', description: 'Grilled free-range chicken, sliced over arugula, cherry tomatoes and Parmesan shavings', price: '€ 16,50' }
+      { name: 'Vitello Tonnato Natalizio', description: 'Tender veal with creamy tuna and caper sauce, pickled red onions, crispy caper berries and toasted croutons.', price: '€ 16,50' },
+      { name: 'Caponata di Melanzane & Burrata', description: 'Sweet-and-sour aubergine salad with tomatoes, celery, onions, olives and capers on toasted ciabatta with creamy burrata.', price: '€ 16,50' }
     ] },
     { category: 'First courses', items: [
-      { name: 'Pasta con Tonno e Melanzane', description: 'Pasta with tender tuna, fried aubergine and fresh mint in a light cherry tomato and white wine sauce', price: '€ 17,50' },
-      { name: 'Pasta alla Rosario', description: 'Pasta with beef tenderloin strips and mushrooms in a creamy tomato cream sauce', price: '€ 19,50' },
-      { name: 'Tagliolini al Tartufo', description: 'Delicate ribbon pasta in a butter, truffle and Parmesan sauce, crowned with freshly shaved truffle', price: '€ 21,50' },
-      { name: 'Gnocchi ripieni', description: 'Potato gnocchi filled with truffle and goat cheese in a creamy porcini mushroom cream sauce', price: '€ 23,50' }
+      { name: 'Homemade Tagliolini al Tartufo', description: 'Fine egg pasta in a silky butter and Parmesan emulsion, topped with freshly shaved winter truffle.', price: '€ 24,50' },
+      { name: 'Pappardelle al Ragù di Cinghiale', description: 'Wide ribbon pasta with slow-braised wild boar ragù, rosemary, juniper, bay leaf and freshly grated pecorino.', price: '€ 22,50' }
     ] },
     { category: 'Main courses', items: [
-      { name: 'Filetto di maiale al Vino Rosso e Prugne', description: 'Tender pork filet medallions in a refined red wine reduction with dried plums on polenta, served with the side of the day', price: '€ 24,50' }
-    ] },
-    { category: 'Pizzas', items: [
-      { name: 'Pizza Porchetta', description: 'Topped with mozzarella, slices of suckling pig, potatoes, Parmesan shavings and fresh rosemary', price: '€ 16,00' },
-      { name: 'Pizza Calzone', description: 'A classic folded pizza generously filled with fruity tomato sauce, melted mozzarella, spicy salami and fresh mushrooms', price: '€ 16,50' },
-      { name: 'Pizza Salsiccia', description: 'Topped with fruity tomato sauce, creamy burrata, savory Italian salsiccia, crisp arugula and cherry tomatoes', price: '€ 17,00' },
-      { name: 'Pizza Bianca al Tartufo', description: 'A white pizza with fine truffle cream, mozzarella, savory bacon, Gorgonzola, fresh mushrooms and delicate Parmesan shavings', price: '€ 17,50' }
+      { name: 'Pan-fried sea bream fillet', description: 'Served with sautéed baby spinach, potato purée and white wine and lemon butter.', price: '€ 27,50' },
+      { name: 'Braised beef cheeks', description: 'Slow-braised until tender in an aromatic red wine reduction, with potato purée and thyme-glazed carrots.', price: '€ 31,50' },
+      { name: 'Pizza with suckling pig ham and burrata jus', description: 'Stone-oven pizza with burrata mozzarella, suckling pig ham, Parmesan shavings and fresh rosemary.', price: '€ 16,50' }
     ] },
     { category: 'Desserts', items: [
-      { name: 'Tartufo Affogato al Caffè', description: 'A semi-frozen delight of coffee and zabaglione cream with a liquid coffee center, coated in crunchy meringue pieces and drowned in hot espresso', price: '€ 8,50' },
-      { name: 'Cannoli alla Siciliana', description: 'Crispy fried pastry tubes, traditionally filled with a delicate fresh sheep’s ricotta cream and finished with chocolate chips', price: '€ 6,50' }
+      { name: 'Warm chocolate cake with a soft centre', description: 'Served with vanilla cream and roasted almonds.', price: '€ 10,50' }
     ] }
   ]
 };
