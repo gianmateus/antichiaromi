@@ -96,6 +96,7 @@ html:has(.holiday-dialog[open]) { overflow: hidden; }
 .holiday-set-menu dl div { border-top: 1px solid var(--line); padding: 8px 0; }
 .holiday-set-menu dt { color: var(--rust); font: 11px var(--mono); text-transform: uppercase; }
 .holiday-set-menu dd { margin: 2px 0 0; font-size: 13px; }
+.holiday-wish { margin: 24px 0 0; padding-top: 14px; border-top: 1px solid var(--line); color: var(--rust); font: 500 18px/1.4 var(--serif); text-align: center; }
 .holiday-page-menus {
   padding: clamp(16px, 4vw, 36px);
   margin-bottom: clamp(24px, 4vw, 40px);
